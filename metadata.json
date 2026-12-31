@@ -1,0 +1,6 @@
+{
+  "name": "Rail Bharat",
+  "description": "Indian train simulator featuring realistic locomotive physics, twin-pipe air brakes, gradient challenges, and authentic bilingual station announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

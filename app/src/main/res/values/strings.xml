@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Rail Bharat</string>
+    <string name="hub_tagline">INDIAN RAILWAYS LOCO SIMULATOR</string>
+    <string name="hub_select_corridor">Select Corridor</string>
+    <string name="hub_weather_label">Conditions</string>
+    <string name="hub_announcement_lang">PA Voice</string>
+    <string name="hub_start_run">Start Run</string>
+    <string name="hub_pa_board">Station PA</string>
+    <string name="hub_career_stats">Pilot Log</string>
+    <string name="cab_speed_unit">km/h</string>
+    <string name="cab_limit_prefix">LIM</string>
+    <string name="cab_throttle">THROTTLE</string>
+    <string name="cab_brake">AIR BRAKE</string>
+    <string name="cab_dyn_brake">DYN BRK</string>
+    <string name="cab_horn">HORN</string>
+    <string name="cab_sand">SAND</string>
+    <string name="cab_wiper">WIPER</string>
+    <string name="cab_lamp">BEAM</string>
+    <string name="cab_announce">PA CALL</string>
+    <string name="cab_doors">DOORS</string>
+    <string name="cab_depart">DEPART</string>
+    <string name="cab_pause">Route</string>
+    <string name="cab_emergency">EMG</string>
+    <string name="cab_next_station">NEXT STOP</string>
+    <string name="cab_signal">SIGNAL</string>
+    <string name="cab_grade">GRADE</string>
+    <string name="cab_adhesion">GRIP</string>
+    <string name="cab_wheel_slip">WHEEL SLIP</string>
+    <string name="debrief_title">Journey Debrief</string>
+    <string name="debrief_return_hub">Dispatch Hub</string>
+    <string name="debrief_drive_again">Drive Again</string>
+    <string name="pa_board_title">Station PA Console</string>
+    <string name="pa_board_subtitle">Authentic 3-tone chime and platform announcements</string>
+</resources>
